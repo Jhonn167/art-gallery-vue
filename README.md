@@ -23,7 +23,7 @@ Sigue estos pasos para correr el proyecto localmente:
 
 1. Clonar el repositorio:
    ```bash
-   git clone <TU_URL_DEL_REPO>
+   git clone <[https://github.com/Jhonn167/art-gallery-vue]>
    cd art-gallery-test
 
 2. Instalar dependencias:
